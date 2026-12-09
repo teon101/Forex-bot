@@ -4,7 +4,7 @@ Status: DONE. All rules are if/then. Changes from the draft are marked in the De
 
 ## Scope
 - Pairs: EURUSD and GBPUSD.
-- Sessions: trade only during London or New York session. Exact UTC hours: TODO in Build 2.
+- Sessions: trade only from 10:00 to 22:00 broker server time (03:00 to 15:00 New York time). Server time = New York time + 7 hours, all year.
 - Timeframes: 4H for overall trend, 1H for main trend, 15M for execution.
 
 ## Setup: level break and retest
@@ -49,3 +49,10 @@ Status: DONE. All rules are if/then. Changes from the draft are marked in the De
 - Weekly drawdown: 6% (the lower of the two notebook numbers).
 - Withdrawal: manual only.
 - Indicator version (EMA crossover, RSI, stochastic) is not in v1. Revisit after v1 works.
+- Session hours: 10:00 to 22:00 server time. Checked in Build 2: busiest hours line up in winter and summer, so the server clock follows New York time.
+- Swing point: a candle whose high (or low) is the highest (or lowest) of 3 candles on each side. Only known 3 candles later.
+- Strong level: a 1H swing point where 2+ swing points sit within 5 pips of each other.
+- Engulfing: candle body fully covers the previous candle body, in the trade direction.
+- Pin bar: rejection wick at least 2x the body, closes in the top third (buy) or bottom third (sell).
+- Confirmation candle must be at least 5 pips tall.
+- Data note: the 2026-12-09 21:00 spike on both pairs is the FOMC decision (real news move). No news rule in v1.
