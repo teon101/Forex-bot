@@ -10,8 +10,9 @@
 - [ ] Build 7: small live
 
 ## Where I am now
-Build 1 done. Next: Build 2 (setup detection). First pin down the fuzzy words in strategy.md (strong level, structure high/low, engulfing, pin bar, retest holds, session hours).
+Build 2 in progress. Done: swings.py, levels.py, candles.py, session check (10:00 to 22:00 server time), setups.py (break, retest, confirmation). Next: hand-check 10 flagged setups on the chart, then Build 3.
 
 ## Log
 - 2026-12-09: Step 0 done (strategy.md).
 - 2026-12-09: Build 1: saved EURUSD and GBPUSD M15 candles to CSV, matched chart.
+- 2026-12-10: Build 2: setups.py flags break and retest setups. Fixed: price must leave the level before a retest counts.
