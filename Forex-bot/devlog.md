@@ -10,7 +10,7 @@
 - [ ] Build 7: small live
 
 ## Where I am now
-Build 3 (backtest) in progress. backtest.py written. Next: run it on the real GBPUSD file, then hand-check 5 trades from backtest_trades.csv (include at least 1 buy) against the MT5 chart.
+Build 3 (backtest) in progress. backtest.py written. v1 baseline result logged below (negative average R). Next: verify the backtest independently (recompute trades from the CSV), then Build 4 validation. Do not tune rules on this same data.
 
 ## Log
 - 2026-12-09: Step 0 done (strategy.md).
@@ -18,6 +18,7 @@ Build 3 (backtest) in progress. backtest.py written. Next: run it on the real GB
 - 2026-12-10: Build 2: setups.py flags break and retest setups. Fixed: price must leave the level before a retest counts.
 
 - 2026-12-12: Build 2 done. 469 setups found on GBPUSD M15 (20000 candles).
+- 2026-12-12: Build 3: v1 baseline on GBPUSD M15 (20000 candles, levels from past data only): 349 setups, 269 trades, win rate 20.8%, average R -0.122, balance 1000 to 861.47, max drawdown -20.2%, longest losing streak 11, profit factor 0.79. Buys -0.256 R (140 trades), sells +0.023 R (129 trades). Not yet verified by an independent check.
 
 ## Ideas for later versions
 Version 1 stays simple on purpose. Add these one at a time, test each against v1:
