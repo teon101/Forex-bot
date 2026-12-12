@@ -1,4 +1,5 @@
 import math
+import sys
 
 import pandas as pd
 
@@ -6,7 +7,7 @@ from candles import add_candle_patterns
 from levels import PIP, find_levels, to_hourly
 from setups import scan_after_break
 
-PAIR_FILE = "GBPUSD_M15.csv"
+PAIR_FILE = sys.argv[1] if len(sys.argv) > 1 else "GBPUSD_M15.csv"
 START_BALANCE = 1000.0
 RISK_PERCENT = 0.5            # risk per trade, % of balance
 PIP_VALUE_PER_LOT = 10        # dollars per pip for 1 standard lot (GBPUSD)
