@@ -229,6 +229,7 @@ if __name__ == "__main__":
     print("setups found (levels from past data only):", len(setups))
 
     trades, skipped = run_backtest(m15, setups, hourly)
-    trades.to_csv("backtest_trades.csv", index=False)
+    trades_file = "trades_" + PAIR_FILE
+    trades.to_csv(trades_file, index=False)
     report(trades, skipped)
-    print("every trade saved to backtest_trades.csv")
+    print("every trade saved to", trades_file)
